@@ -1,0 +1,414 @@
+@media only screen and (min-width:200px) and (max-width:575px) {
+    
+.headerMid{
+  display: flex;
+    flex-direction: column;  
+}
+.headerMid img{
+    width: 150px;
+}
+.btnOuter{
+    position: fixed;
+    width: 100%;
+    
+    bottom: 0px;
+    gap: 0px;
+}
+.btnOuter>button{
+       width: 50%;
+       border: 0px;
+       border-radius: 0px;
+  }
+  .btnOuter>button:hover{
+    opacity: 1;
+  }
+  .digimark{
+
+   display: flex;
+   flex-direction: column;
+}
+  .digicontent{
+    padding: 0px 20px;
+    
+    display: flex;
+    flex-direction: column;
+    
+  }
+   .digicontent>h1{
+    text-align: center;
+    padding-bottom: 10px;
+    font-size: 35px;
+}
+  .digicontent>h1>br{
+    display: none;
+    
+}
+.digicontent>p{
+    text-align: center;
+}
+.dmbtn{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    padding-top: 10px;
+  }
+  .dnldbtn{
+    justify-content: center;
+    padding-top: 10px;
+
+
+  }
+  .formleft{
+    background: transparent;
+    padding: 10px 0px;
+    margin-left: ;
+    width: 90%;
+  }
+  .formcontainer{
+    width: 100%;
+    margin-left: 30px;
+  }
+  .formcontainer>article>h2{
+      font-size: 20px;
+  }
+  .formcontainer>article{
+    width: 90%;
+  }
+  .formcontainer>article>h4{
+    font-size: 20px;
+  }
+  .formcontainer>form{
+    width: 100%;
+  }
+  .formcontainer>form>input{
+    width: 100%;
+  }
+  .formcontainer>form>button{
+    width: auto;
+    
+  }
+  .ac1{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding-bottom: 20px;
+    grid-gap: 10px;
+    background: none;
+    margin-left: 20px;
+  }
+
+  .keycourses{
+   display: grid;
+   grid-template-columns: repeat(1, 1fr);
+    padding-left: 20px;
+    width: 90%;
+  }
+  .keycourses>h2{
+    font-size: 25px;
+        text-align: left;
+        width: 290px;
+        padding-bottom: 20px;
+        color: #0A2134;
+  }
+  .coursescontent{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    padding-left: 15px;
+   
+  }
+  .ccd1{
+    width: 95%;
+    padding-left: 15px;
+  }
+  .copt1{
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    justify-content: center;
+    align-items: center;
+  }
+  .copt1>h2{
+    font-size: 30px;
+
+  }
+  .coptcontent{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .certifiedMid{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    width: 90%;
+  }
+  .certifiedMid>article{
+   
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .certifiedMid>article>h1{
+    text-align: center;
+    font-size: 30px;
+    justify-content: center;
+  }
+  .certifiedMid>article>p{
+    text-align: center;
+    padding: 10px 20px ;
+  }
+  .cmcont{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .cmcont>h2{
+    font-size: 20px;
+  }
+  .certifiedMid >article>button{
+     margin-left: 20px;
+  }
+.certifiedMid figure{
+    padding: 0px;
+   
+}
+.ccmlist{
+   
+}
+.ccmlist>ul{
+   display: grid;
+   grid-template-columns: repeat(2, 1fr);
+   grid-gap: 20px;
+}
+.ccmcontent{
+  padding-left: 0px;
+  display: grid;
+}
+.ccmbtn{
+  display: ;
+  padding-left: 0px;
+}
+.frames1>P{
+  font-size: 17px;
+}
+.curriculum{
+  padding-left: 20px;
+}
+.whydm{
+  padding-left: 20px;
+}
+.whydmcontent{
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+}
+.whydmcontent1{
+  width: 90%;
+}
+.rsreviews{
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+}
+.rsr1{
+  width: 90%;
+  margin: auto;
+  margin-bottom: 30px;
+  height: 90%;
+}
+.courseimg{
+  width: 90%;
+  border-radius: 0px 18px 18px 0px;
+}
+.courseimg>figure{
+  display: none;
+}
+.cicontent>article{
+  padding-bottom: 50px;
+}
+.ccmbtn1{
+  position: absolute;
+  
+  margin-left: -100px;
+}
+.faq1{
+  padding-left: 20px;
+}
+.faqtitle{
+  width: 90%;
+}
+.faqcontent{
+   width: 95%;
+}
+.hphead{
+  width: 90%;
+
+}
+.hphead>figure>img{
+  width: 95%;
+  padding-top: 10px;
+}
+.footer1{
+  width: 90%;
+  padding-left: 10px;
+}
+.footer1>P{
+  margin-bottom: 20px;
+}
+}
+
+
+
+@media only screen and (min-width:576px) and (max-width:991px){
+
+  
+  .headerMid{
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .headerMid img{
+    width: 180px;
+  }
+
+  .btnOuter{
+    position: static;
+    width: auto;
+    bottom: auto;
+    gap: 12px;
+  }
+
+  .btnOuter > button{
+    width: auto;
+    border-radius: 6px;
+  }
+
+  
+  .digimark{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .digicontent{
+    padding: 0px 40px;
+    align-items: flex-start;
+  }
+
+  .digicontent > h1{
+    text-align: left;
+    font-size: 40px;
+  }
+
+  .digicontent > p{
+    text-align: left;
+  }
+
+  .dmbtn{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+ 
+  .formleft{
+    width: 100%%;
+    margin-left: 0;
+  }
+
+  .formcontainer{
+    width: 100%;
+  }
+
+  .formcontainer > article,
+  .formcontainer > form{
+    width: 100%;
+  }
+
+  .formcontainer > form > input{
+    width: 100%;
+  }
+   .ac1{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+   }
+  
+  .keycourses{
+    grid-template-columns: repeat(2, 1fr);
+    padding-left: 40px;
+    width: 100%;
+  }
+
+  .coursescontent{
+    grid-template-columns: repeat(1, 1fr);
+    padding-left: 0;
+    display: table;
+    margin-left: 120px;
+  }
+  .copt1{
+    width: 80%;
+  }
+  .coptcontent{
+    grid-template-columns: repeat(2, 1fr);
+    margin-left: -40px;
+  }
+
+  
+  .certifiedMid{
+    grid-template-columns: repeat(1, 1fr);
+    width: 90%;
+  }
+
+  .certifiedMid > article > h1,
+  .certifiedMid > article > p{
+    text-align: left;
+  }
+
+  
+  .ccmlist > ul{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 10px;
+  }
+  .whydmhead{
+    padding-left: 10px;
+  }
+  .whydmcontent{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    margin-left: 90px;
+  }
+  
+  .rsreviews{
+    grid-template-columns: repeat(2, 1fr);
+    padding-left: 10px;
+  }
+
+  .rsr1{
+    width: 95%;
+    height: auto;
+  }
+   .courseimg{
+  width: 90%;
+  border-radius: 0px 18px 18px 0px;
+}
+.courseimg>figure{
+  display: none;
+}
+.ccmbtn1{
+  margin-left: -60px;
+}
+.hphead{
+  width: 90%;
+
+}
+.hphead>figure>img{
+  width: 95%;
+  padding-top: 10px;
+}
+ 
+  .faqtitle,
+  .faqcontent{
+    width: 95%;
+  }
+
+  .footer1{
+    width: 95%;
+    padding-left: 20px;
+  }
+
+}
+
+
